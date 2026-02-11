@@ -1,0 +1,15 @@
+{
+  "name": "AUREN Dev Environment",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {}
+  },
+  "postCreateCommand": "pip install -r auren/requirements.txt && pip install -r ved/backend/requirements.txt",
+  "forwardPorts": [8000, 8001, 5173, 3000],
+  "portsAttributes": {
+    "8000": {"label": "VED Backend"},
+    "8001": {"label": "AUREN Core"},
+    "5173": {"label": "VED Dashboard"},
+    "3000": {"label": "World Sim"}
+  }
+}
