@@ -1,0 +1,294 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #0a0a0f;
+  color: #e0e0e0;
+  min-height: 100vh;
+}
+
+.ved-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #151520;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #2a2a3a;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #00ff88;
+  text-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+}
+
+.status-bar {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.status-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ff4444;
+  transition: background 0.3s;
+}
+
+.status-dot.online {
+  background: #00ff88;
+  box-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+}
+
+.status-dot.warning {
+  background: #ffaa00;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.panel {
+  background: #151520;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #2a2a3a;
+}
+
+.panel h3 {
+  color: #00ff88;
+  margin-bottom: 15px;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.waveform-container {
+  height: 200px;
+  background: #0f0f15;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.metric {
+  background: #0f0f15;
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 3px solid #00ff88;
+}
+
+.metric-label {
+  font-size: 12px;
+  color: #888;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+
+.metric-value {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.metric-value.warning {
+  color: #ffaa00;
+}
+
+.metric-value.critical {
+  color: #ff4444;
+}
+
+.controls-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.btn {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+.btn-primary {
+  background: #00ff88;
+  color: #0a0a0f;
+}
+
+.btn-primary:hover {
+  background: #00dd77;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: #2a2a3a;
+  color: #e0e0e0;
+  border: 1px solid #3a3a4a;
+}
+
+.btn-secondary:hover {
+  background: #3a3a4a;
+}
+
+.btn-danger {
+  background: #ff4444;
+  color: white;
+}
+
+.btn-danger:hover {
+  background: #ff2222;
+}
+
+.scenario-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.scenario-btn {
+  padding: 10px;
+  border: 1px solid #3a3a4a;
+  background: #0f0f15;
+  color: #e0e0e0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 11px;
+}
+
+.scenario-btn:hover {
+  border-color: #00ff88;
+  background: #1a1a25;
+}
+
+.scenario-btn.active {
+  background: #00ff88;
+  color: #0a0a0f;
+  border-color: #00ff88;
+}
+
+.event-log {
+  height: 300px;
+  overflow-y: auto;
+  background: #0f0f15;
+  border-radius: 8px;
+  padding: 10px;
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+}
+
+.event-item {
+  padding: 5px 0;
+  border-bottom: 1px solid #1f1f2a;
+  display: flex;
+  gap: 10px;
+}
+
+.event-time {
+  color: #666;
+  min-width: 80px;
+}
+
+.event-type {
+  min-width: 100px;
+  font-weight: bold;
+}
+
+.event-type.command {
+  color: #00ff88;
+}
+
+.event-type.warning {
+  color: #ffaa00;
+}
+
+.event-type.error {
+  color: #ff4444;
+}
+
+.band-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.band-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.band-label {
+  width: 60px;
+  font-size: 12px;
+  color: #888;
+}
+
+.band-track {
+  flex: 1;
+  height: 20px;
+  background: #0f0f15;
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+}
+
+.band-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #00ff88, #00ccff);
+  transition: width 0.3s ease;
+}
+
+.band-value {
+  width: 50px;
+  text-align: right;
+  font-size: 12px;
+  font-family: monospace;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+h4 {
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}

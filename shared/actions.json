@@ -1,0 +1,13 @@
+{
+  "version": "auren-taxonomy-v1",
+  "risk_tiers": {"LOW": "lights/media", "MED": "appliances/blinds", "HIGH": "locks/vehicles"},
+  "integrations": ["HomeKit", "iOS Shortcuts", "TTS", "HID"],
+  "actions": [
+    {"id": "ACT_LIGHTS_ON", "family": "SmartHome", "risk_tier": "LOW", "requires_confirm": true},
+    {"id": "ACT_CURTAINS_CLOSE", "family": "SmartHome", "risk_tier": "MED", "requires_confirm": true},
+    {"id": "ACT_CAR_START", "family": "Vehicle", "risk_tier": "HIGH", "requires_confirm": true, "requires_secondary_confirm": true},
+    {"id": "ACT_PHONE_ANSWER", "family": "Phone", "risk_tier": "LOW", "requires_confirm": true},
+    {"id": "ACT_SCROLL", "family": "Phone", "risk_tier": "LOW", "requires_confirm": false},
+    {"id": "ACT_UNDO", "family": "System", "risk_tier": "LOW", "requires_confirm": false}
+  ]
+}

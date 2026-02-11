@@ -1,0 +1,16 @@
+{
+  "version": "auren-taxonomy-v1",
+  "source": "HEALTHTECH PRODUCT-BRAIN ENVIRONMENT CONTROL.txt",
+  "tokens": [
+    {"token": "SYS_ARMED_WINDOW", "type": "system_mode", "name": "Armed Listening Window"},
+    {"token": "NK1_ACTIVE_SPECIAL", "type": "neural_key", "name": "Focus + Double Clench", "components": [{"signal": "EEG_STATE_FOCUS"}, {"signal": "GESTURE_JAW_DOUBLE_CLENCH"}]},
+    {"token": "NK2_FLOW_SPECIAL", "type": "neural_key", "name": "Relax + Head Tilt", "components": [{"signal": "EEG_STATE_RELAX"}, {"signal": "IMU_HEAD_TILT"}]},
+    {"token": "NK3_WAKE_WAITER", "type": "neural_key", "name": "Triple Blink", "components": [{"signal": "GESTURE_BLINK_TRIPLE"}]},
+    {"token": "CONFIRM", "type": "confirmation", "name": "Confirm"},
+    {"token": "CANCEL", "type": "confirmation", "name": "Cancel"},
+    {"token": "YES_BLINK_LONG", "type": "yes_no", "name": "YES (long blink >500ms)"},
+    {"token": "NO_BLINK_DOUBLE", "type": "yes_no", "name": "NO (double blink)"},
+    {"token": "GESTURE_JAW_DOUBLE_CLENCH", "type": "gesture", "name": "Double Jaw Clench"},
+    {"token": "IMU_HEAD_SHAKE_UNDO", "type": "gesture", "name": "Head Shake (Undo)"}
+  ]
+}
